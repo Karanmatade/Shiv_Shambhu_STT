@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "511857147649",
+    "project_id": "shivshambhu-52131",
+    "storage_bucket": "shivshambhu-52131.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:511857147649:android:96a50db39dcb0f9fcfa500",
+        "android_client_info": {
+          "package_name": "com.example.bazaaro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5BKfPZ3hlnfBtGeYOy5sT06KQYmnm7io"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:511857147649:android:xxxxxxxxxxxxxxxxxxxx",
+        "android_client_info": {
+          "package_name": "com.example.bazaaro_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5BKfPZ3hlnfBtGeYOy5sT06KQYmnm7io"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

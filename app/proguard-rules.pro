@@ -19,3 +19,23 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+# Razorpay Payment Gateway
+-keep class com.razorpay.** { *; }
+-dontwarn com.razorpay.**
+-keep class proguard.annotation.** { *; }
+-dontwarn proguard.annotation.**
+
+# SLF4J Logger
+-keep class org.slf4j.** { *; }
+-dontwarn org.slf4j.**
+-keep class org.slf4j.impl.StaticLoggerBinder { *; }
+
+# Keep all classes that might be referenced by reflection
+-keepattributes *Annotation*
+-keepattributes Signature
+-keepattributes InnerClasses
+-keepattributes EnclosingMethod
+
+# Keep all public classes in the main package
+-keep public class com.example.shivshambhu.** { *; }

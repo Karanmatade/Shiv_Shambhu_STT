@@ -19,6 +19,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Bazaaro"
+rootProject.name = "ShivShambhu"
 include(":app")
+include(":admin")
  

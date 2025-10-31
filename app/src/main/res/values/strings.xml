@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Bazaaro</string>
+    <string name="app_name">ShivShambhu</string>
     <string name="personalInformation">Personal information</string>
     <string name="language">Language</string>
     <string name="orderHistory">Order history</string>
@@ -42,12 +42,13 @@
     <string name="discount">Discount</string>
     <string name="total_amount">Total Amount</string>
     <string name="checkout">Checkout</string>
+    <string name="buyNow">Buy now</string>
     <string name="error_message_default">An error has occurred.</string>
     <string name="try_again">Try again</string>
     <string name="home">Home</string>
     <string name="category">Category</string>
-    <string name="B">B</string>
-    <string name="azaaro">azaaro</string>
+    <string name="B">ShivShambhu</string>
+    <string name="azaaro" />
     <string name="do_you_have_coupon_code">Do you have a Coupon Code?</string>
     <string name="enter_coupon_code">Enter Coupon Code</string>
     <string name="your_promo_codes">Your Promo Codes</string>
